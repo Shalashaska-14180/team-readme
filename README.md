@@ -28,4 +28,5 @@ Ask us questions through the Issues tab.
 ## Learning Goals
 
 - Learn **Git branching**
-- I hate physics
+- who even likes physics
+- Learn how to resolve merge conflicts
